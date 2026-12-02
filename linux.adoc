@@ -53,3 +53,22 @@ df -h
 ----
 lsblk
 ----
+
+==== Create folder
+
+----
+mkdir newfolder
+----
+
+==== Remove Empty Dir
+
+----
+rmdir newfolder
+----
+
+==== Remove Dir with files
+
+----
+rm -r ./newfolder
+----
+
