@@ -162,3 +162,18 @@ systemctl stop <unit>
 ----
 systemctl restart <unit>
 ----
+
+== System Utils
+
+=== Get usage of memory
+
+----
+# in bytes
+free
+
+# in mb
+free -m
+
+# in gb
+free -g
+----
