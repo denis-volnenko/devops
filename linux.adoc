@@ -101,3 +101,13 @@ ls
 ----
 ls -La
 ----
+
+==== Set file and folder permissions
+
+----
+# RWX
+chmod 777 ./file.txt
+
+# RW
+chmod 666 ./file.txt
+----
