@@ -4,21 +4,15 @@
 
 == Commands
 
-=== Get IP
+=== Processes
 
-----
-sudo apt install net-tools -y
-
-ifconfig
-----
-
-=== Get list of processes
+==== Get list of processes
 
 ----
 ps -aux
 ----
 
-=== Get interactive list of processes
+==== Get interactive list of processes
 
 ----
 top
@@ -30,19 +24,31 @@ sudo apt install htop -y
 htop
 ----
 
-=== Get size of current folder
+=== Network
+
+==== Get IP
+
+----
+sudo apt install net-tools -y
+
+ifconfig
+----
+
+=== File system
+
+==== Get size of current folder
 
 ----
 du -sh
 ----
 
-=== Get list of disks
+==== Get list of disks
 
 ----
 df -h
 ----
 
-=== Get list of block devices
+==== Get list of block devices
 
 ----
 lsblk
