@@ -2,17 +2,16 @@
 :toc:
 :sectnums:
 
-== Commands
 
-=== Processes
+== Processes
 
-==== Get list of processes
+=== Get list of processes
 
 ----
 ps -aux
 ----
 
-==== Get interactive list of processes
+=== Get interactive list of processes
 
 ----
 top
@@ -24,9 +23,9 @@ sudo apt install htop -y
 htop
 ----
 
-=== Network
+== Network
 
-==== Get IP
+=== Get IP
 
 ----
 sudo apt install net-tools -y
@@ -34,75 +33,75 @@ sudo apt install net-tools -y
 ifconfig
 ----
 
-=== File system
+== File system
 
-==== Get size of current folder
+=== Get size of current folder
 
 ----
 du -sh
 ----
 
-==== Get list of disks
+=== Get list of disks
 
 ----
 df -h
 ----
 
-==== Get list of block devices
+=== Get list of block devices
 
 ----
 lsblk
 ----
 
-==== Create folder
+=== Create folder
 
 ----
 mkdir newfolder
 ----
 
-==== Remove Empty Dir
+=== Remove Empty Dir
 
 ----
 rmdir newfolder
 ----
 
-==== Remove Dir with files
+=== Remove Dir with files
 
 ----
 rm -r ./newfolder
 ----
 
-==== Get current directory
+=== Get current directory
 
 ----
 pwd
 ----
 
-==== Create new text file
+=== Create new text file
 
 ----
 touch newfile.txt
 ----
 
-==== Get content of text file
+=== Get content of text file
 
 ----
 cat ./newfile.txt
 ----
 
-==== Get list of files
+=== Get list of files
 
 ----
 ls
 ----
 
-==== Get list of files with attributes
+=== Get list of files with attributes
 
 ----
 ls -La
 ----
 
-==== Set file and folder permissions
+=== Set file and folder permissions
 
 ----
 # RWX
