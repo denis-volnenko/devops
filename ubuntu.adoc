@@ -1,6 +1,14 @@
 = Ubuntu
+:toc:
+:sectnums:
 
 == Server
+
+=== Install File Browser with Editor
+
+----
+suo apt install -y mc
+----
 
 === Install Port Scanner
 
