@@ -35,3 +35,13 @@ sudo apt install -y snap
 ----
 
 == Desktop
+
+=== Install Chrome
+
+----
+sudo apt install -y chromium-browser 
+----
+
+----
+sudo snap install chromium
+----
