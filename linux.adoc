@@ -107,7 +107,9 @@ ls -La
 ----
 # RWX
 chmod 777 ./file.txt
+chmod a+rwx ./file.txt
 
 # RW
 chmod 666 ./file.txt
+chmod a+rw ./file.txt
 ----
