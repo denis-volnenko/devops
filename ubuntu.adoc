@@ -28,4 +28,10 @@ sudo apt install -y fail2ban
 sudo apt install -y net-tools
 ----
 
+=== Install snap
+
+----
+sudo apt install -y snap
+----
+
 == Desktop
