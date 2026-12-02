@@ -1,5 +1,11 @@
 = Docker
 
+== Terms
+
+----
+container - instance of image.
+----
+
 == Pull image
 
 ----
