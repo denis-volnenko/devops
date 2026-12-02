@@ -1,13 +1,14 @@
 = Docker
 
+== Pull image
+
+----
+docker pull hello-world
+----
+
 == Run hello-world
 
 ----
 docker run hello-world
 ----
 
-== Pull image
-
-----
-docker pull hello-world
-----
