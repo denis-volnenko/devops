@@ -136,3 +136,29 @@ sudo shutdown -h now
 sudo reboot
 sudo shutdown -r now
 ----
+
+== System Daemons
+
+=== Get Daemon Status
+
+----
+systemctl status <unit>
+----
+
+=== Start Daemon
+
+----
+systemctl start <unit>
+----
+
+=== Stop Daemon
+
+----
+systemctl stop <unit>
+----
+
+=== Restart Daemon
+
+----
+systemctl restart <unit>
+----
