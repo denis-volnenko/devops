@@ -19,3 +19,7 @@ ifconfig
 ----
 ps -aux
 ----
+
+----
+top
+----
