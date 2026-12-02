@@ -18,6 +18,7 @@ top
 ----
 
 ----
+# install htop
 sudo apt install htop -y
 
 htop
@@ -28,6 +29,7 @@ htop
 === Get IP
 
 ----
+# install net-tools
 sudo apt install net-tools -y
 
 ifconfig
