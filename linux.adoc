@@ -89,3 +89,15 @@ touch newfile.txt
 ----
 cat ./newfile.txt
 ----
+
+==== Get list of files
+
+----
+ls
+----
+
+==== Get list of files with attributes
+
+----
+ls -La
+----
