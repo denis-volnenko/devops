@@ -12,16 +12,28 @@ docker pull hello-world
 docker run hello-world
 ----
 
-== Get process list
+== Get list of active containers
 
 ----
 docker ps
 ----
 
-== Kill process
+== Get list of all containers
 
 ----
-docker kill <pid>
+docker ps -a
+----
+
+== Kill container
+
+----
+docker kill <container id>
+----
+
+== Remove container
+
+----
+docker rm <container>
 ----
 
 == Run nginx demo
