@@ -18,3 +18,14 @@ docker run hello-world
 docker ps
 ----
 
+== Kill process
+
+----
+docker kill <pid>
+----
+
+== Run nginx demo
+
+----
+docker run nginxdemos/hello
+----
