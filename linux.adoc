@@ -13,3 +13,9 @@ sudo apt install net-tools -y
 ----
 ifconfig
 ----
+
+=== List of processes
+
+----
+ps -aux
+----
