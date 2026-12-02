@@ -35,6 +35,12 @@ sudo apt install net-tools -y
 ifconfig
 ----
 
+=== Get open ports on localhost
+
+----
+nmap localhost
+----
+
 == File system
 
 === Get size of current folder
