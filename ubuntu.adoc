@@ -7,13 +7,19 @@
 === Install File Browser with Editor
 
 ----
-suo apt install -y mc
+sudo apt install -y mc
 ----
 
 === Install Port Scanner
 
 ----
 sudo apt install -y nmap
+----
+
+=== Install Locker password brut-force
+
+----
+sudo apt install -y fail2ban
 ----
 
 == Desktop
