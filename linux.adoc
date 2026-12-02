@@ -8,18 +8,23 @@
 
 ----
 sudo apt install net-tools -y
-----
-
-----
 ifconfig
 ----
 
-=== List of processes
+=== Get list of processes
 
 ----
 ps -aux
 ----
 
+=== Get interactive list of processes
+
 ----
 top
 ----
+
+----
+sudo apt install htop -y
+htop
+----
+
