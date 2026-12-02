@@ -39,11 +39,17 @@ docker kill <container id>
 == Remove container
 
 ----
-docker rm <container>
+docker rm <container_name>
 ----
 
 == Run nginx demo
 
 ----
 docker run nginxdemos/hello
+----
+
+== Get shell of container
+
+----
+docker exec -it <container_id> /bin/sh
 ----
