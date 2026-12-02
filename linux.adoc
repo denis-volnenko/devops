@@ -77,3 +77,15 @@ rm -r ./newfolder
 ----
 pwd
 ----
+
+==== Create new text file
+
+----
+touch newfile.txt
+----
+
+==== Get content of text file
+
+----
+cat ./newfile.txt
+----
