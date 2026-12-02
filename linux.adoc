@@ -1,1 +1,13 @@
+= Linux
 
+== Commands
+
+=== Get IP
+
+----
+sudo apt install net-tools -y
+----
+
+----
+ifconfig
+----
