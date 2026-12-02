@@ -1,1 +1,11 @@
 = Ubuntu
+
+== Server
+
+=== Install Port Scanner
+
+----
+sudo apt install -y nmap
+----
+
+== Desktop
