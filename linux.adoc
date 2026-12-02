@@ -8,6 +8,7 @@
 
 ----
 sudo apt install net-tools -y
+
 ifconfig
 ----
 
@@ -25,6 +26,24 @@ top
 
 ----
 sudo apt install htop -y
+
 htop
 ----
 
+=== Get size of current folder
+
+----
+du -sh
+----
+
+=== Get list of disks
+
+----
+df -h
+----
+
+=== Get list of block devices
+
+----
+lsblk
+----
