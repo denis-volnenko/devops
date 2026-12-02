@@ -72,3 +72,8 @@ rmdir newfolder
 rm -r ./newfolder
 ----
 
+==== Get current directory
+
+----
+pwd
+----
