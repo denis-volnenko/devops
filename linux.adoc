@@ -177,3 +177,15 @@ free -m
 # in gb
 free -g
 ----
+
+=== Get processor info
+
+----
+lscpu
+----
+
+=== Get count of cores
+
+----
+nproc
+----
