@@ -1,5 +1,23 @@
 = MacOS Brew (x64)
 
+== Install pcre2 (for mc)
+
+----
+brew install pcre2
+----
+
+== Install glib (for mc)
+
+----
+brew install glib
+----
+
+== Install mc
+
+----
+brew install mc
+----
+
 == Install wget
 
 ----
