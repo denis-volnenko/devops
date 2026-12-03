@@ -4,13 +4,15 @@
 
 Install software for desktop development.
 
-== Install pcre2 (for mc)
+== Install libraries
+
+=== Install pcre2 (for mc)
 
 ----
 brew install pcre2
 ----
 
-== Install glib (for mc)
+=== Install glib (for mc)
 
 ----
 brew install glib
