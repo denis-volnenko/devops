@@ -1,0 +1,13 @@
+= MacOS Brew (x64)
+
+== Install wget
+
+----
+brew install wget
+----
+
+== Install nmap
+
+----
+brew install nmap
+----
