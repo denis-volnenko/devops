@@ -34,14 +34,17 @@ brew install wget
 brew install nmap
 ----
 
-== Install codex (cli agent)
+== Install AI tools
+
+=== Install codex (cli agent)
 
 ----
 brew install codex
 ----
 
-== Install ollama (local model)
+=== Install ollama (local model)
 
 ----
 brew install ollama
 ----
+
