@@ -1,4 +1,6 @@
 = MacOS Brew (x64)
+:toc:
+:sectnums:
 
 Install software for desktop development.
 
