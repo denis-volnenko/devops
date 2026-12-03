@@ -11,3 +11,15 @@ brew install wget
 ----
 brew install nmap
 ----
+
+== Install codex
+
+----
+brew install codex
+----
+
+== Install ollama
+
+----
+brew install ollama
+----
