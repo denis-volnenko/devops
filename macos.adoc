@@ -22,25 +22,25 @@ brew install glib
 brew install mc
 ----
 
-== Install wget
+== Install wget (http client)
 
 ----
 brew install wget
 ----
 
-== Install nmap
+== Install nmap (port scanner)
 
 ----
 brew install nmap
 ----
 
-== Install codex
+== Install codex (cli agent)
 
 ----
 brew install codex
 ----
 
-== Install ollama
+== Install ollama (local model)
 
 ----
 brew install ollama
