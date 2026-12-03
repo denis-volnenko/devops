@@ -16,19 +16,23 @@ brew install pcre2
 brew install glib
 ----
 
-== Install mc (file browser)
+== Install system tools
+
+=== Install mc (file browser)
 
 ----
 brew install mc
 ----
 
-== Install wget (http client)
+== Install network tools
+
+=== Install wget (http client)
 
 ----
 brew install wget
 ----
 
-== Install nmap (port scanner)
+=== Install nmap (port scanner)
 
 ----
 brew install nmap
