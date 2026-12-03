@@ -1,5 +1,7 @@
 = MacOS Brew (x64)
 
+Install software for desktop development.
+
 == Install pcre2 (for mc)
 
 ----
