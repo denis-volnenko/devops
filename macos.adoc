@@ -25,11 +25,15 @@ eval "$(/usr/local/bin/brew shellenv)"
 === Prepare brew folders
 
 ----
+echo "fix: /usr/local/var/homebrew"
 sudo mkdir -p /usr/local/var/homebrew
 sudo chown -R "$(whoami)":admin /usr/local/var/homebrew
 sudo chmod u+w /usr/local/var/homebrew
 
-
+echo "fix: /usr/local/var/homebrew/locks"
+sudo mkdir -p /usr/local/var/homebrew/locks
+sudo chown -R "$(whoami)":admin /usr/local/var/homebrew/locks
+sudo chmod u+w /usr/local/var/homebrew/locks
 ----
 
 == Install libraries
