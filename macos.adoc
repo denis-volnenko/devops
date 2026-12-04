@@ -6,13 +6,20 @@ Install software for desktop development.
 
 == Install Brew
 
-=== Prepare for brew installation
+=== Create folders and git clone brew
 
 ----
 sudo mkdir -p /usr/local/Homebrew /usr/local/bin
 sudo chown -R "$(whoami)":admin /usr/local/Homebrew
 git clone --branch 6.0.22 --depth 1 https://github.com/Homebrew/brew.git /usr/local/Homebrew
 sudo ln -sf /usr/local/Homebrew/bin/brew /usr/local/bin/brew
+----
+
+=== Set brew variables
+
+----
+echo 'eval "$(/usr/local/bin/brew shellenv)"' >> ~/.zprofile
+eval "$(/usr/local/bin/brew shellenv)"
 ----
 
 == Install libraries
