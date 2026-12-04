@@ -54,3 +54,16 @@ brew install codex
 brew install ollama
 ----
 
+== Install dev tools
+
+=== Install ansible
+
+----
+brew install ansible
+----
+
+== Install container tools
+
+----
+brew install podman
+----
