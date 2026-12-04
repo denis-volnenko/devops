@@ -135,6 +135,12 @@ brew install wget
 brew install curl
 ----
 
+=== Install iperf3 (speed test)
+
+----
+brew install iperf3
+----
+
 === Install nmap (port scanner)
 
 ----
