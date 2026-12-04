@@ -109,6 +109,12 @@ brew install mc
 brew install htop
 ----
 
+=== Install btop (process viewer)
+
+----
+brew install btop
+----
+
 == Install network tools
 
 === Install wget (http client)
@@ -157,6 +163,12 @@ brew install ansible
 
 ----
 brew install podman
+----
+
+=== Install ctop
+
+----
+brew install ctop
 ----
 
 === Install kubectl
