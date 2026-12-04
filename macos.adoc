@@ -147,6 +147,12 @@ brew install wget
 brew install curl
 ----
 
+=== Install httping
+
+----
+brew install httping
+----
+
 === Install iperf3 (speed test)
 
 ----
