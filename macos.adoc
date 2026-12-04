@@ -39,6 +39,46 @@ echo "fix: /usr/local/opt"
 sudo mkdir -p /usr/local/opt
 sudo chown -R "$(whoami)":admin /usr/local/opt
 sudo chmod u+w /usr/local/opt
+
+echo "fix: /usr/local/bin"
+sudo mkdir -p /usr/local/bin
+sudo chown -R "$(whoami)":admin /usr/local/bin
+sudo chmod u+w /usr/local/bin
+
+echo "fix: /usr/local/Cellar"
+sudo mkdir -p /usr/local/Cellar
+sudo chown -R "$(whoami)":admin /usr/local/Cellar
+sudo chmod u+w /usr/local/Cellar
+
+echo "fix: /usr/local/etc"
+sudo mkdir -p /usr/local/etc
+sudo chown -R "$(whoami)":admin /usr/local/etc
+sudo chmod u+w /usr/local/etc
+
+echo "fix: /usr/local/opt/cmake"
+sudo mkdir -p /usr/local/opt/cmake
+sudo chown -R "$(whoami)":admin /usr/local/opt/cmake
+sudo chmod u+w /usr/local/opt/cmake
+
+echo "fix: /usr/local/share"
+sudo mkdir -p /usr/local/share
+sudo chown -R "$(whoami)":admin /usr/local/share
+sudo chmod u+w /usr/local/share
+
+echo "fix: /usr/local/lib"
+sudo mkdir -p /usr/local/lib
+sudo chown -R "$(whoami)":admin /usr/local/lib
+sudo chmod u+w /usr/local/lib
+
+echo "fix: /usr/local/include"
+sudo mkdir -p /usr/local/include
+sudo chown -R "$(whoami)":admin /usr/local/include
+sudo chmod u+w /usr/local/include
+
+echo "fix: /usr/local/Frameworks"
+sudo mkdir -p /usr/local/Frameworks
+sudo chown -R "$(whoami)":admin /usr/local/Frameworks
+sudo chmod u+w /usr/local/Frameworks
 ----
 
 == Install libraries
