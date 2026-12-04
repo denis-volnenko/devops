@@ -129,6 +129,12 @@ brew install btop
 brew install wget
 ----
 
+=== Install curl (http client)
+
+----
+brew install curl
+----
+
 === Install nmap (port scanner)
 
 ----
