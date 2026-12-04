@@ -26,6 +26,12 @@ brew install glib
 brew install mc
 ----
 
+=== Install htop (process viewer)
+
+----
+brew install htop
+----
+
 == Install network tools
 
 === Install wget (http client)
