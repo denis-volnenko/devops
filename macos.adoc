@@ -45,6 +45,11 @@ sudo mkdir -p /usr/local/bin
 sudo chown -R "$(whoami)":admin /usr/local/bin
 sudo chmod u+w /usr/local/bin
 
+echo "fix: /usr/local/sbin"
+sudo mkdir -p /usr/local/sbin
+sudo chown -R "$(whoami)":admin /usr/local/sbin
+sudo chmod u+w /usr/local/sbin
+
 echo "fix: /usr/local/Cellar"
 sudo mkdir -p /usr/local/Cellar
 sudo chown -R "$(whoami)":admin /usr/local/Cellar
