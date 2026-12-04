@@ -34,6 +34,11 @@ echo "fix: /usr/local/var/homebrew/locks"
 sudo mkdir -p /usr/local/var/homebrew/locks
 sudo chown -R "$(whoami)":admin /usr/local/var/homebrew/locks
 sudo chmod u+w /usr/local/var/homebrew/locks
+
+echo "fix: /usr/local/opt"
+sudo mkdir -p /usr/local/opt
+sudo chown -R "$(whoami)":admin /usr/local/opt
+sudo chmod u+w /usr/local/opt
 ----
 
 == Install libraries
