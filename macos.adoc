@@ -64,6 +64,14 @@ brew install ansible
 
 == Install container tools
 
+=== Install podman
+
 ----
 brew install podman
+----
+
+=== Install kubectl
+
+----
+brew install kubectl
 ----
