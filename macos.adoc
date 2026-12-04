@@ -75,3 +75,15 @@ brew install podman
 ----
 brew install kubectl
 ----
+
+=== Install kubectx
+
+----
+brew install kubectx
+----
+
+=== Install kubens
+
+----
+brew install kubens
+----
