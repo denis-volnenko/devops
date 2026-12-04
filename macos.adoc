@@ -152,6 +152,12 @@ brew install wget
 brew install curl
 ----
 
+=== Install axel (http client)
+
+----
+brew install axel
+----
+
 === Install httping
 
 ----
