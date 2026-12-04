@@ -103,6 +103,18 @@ brew install glib
 brew install mc
 ----
 
+=== Install uuid generator
+
+----
+brew install ossp-uuid
+----
+
+=== Install password generator
+
+----
+brew install randpass
+----
+
 === Install 7zip 
 
 ----
