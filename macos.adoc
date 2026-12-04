@@ -181,6 +181,18 @@ brew install ollama
 
 == Install dev tools
 
+=== Instal openjdk8
+
+----
+brew install openjdk@8
+----
+
+=== Install maven
+
+----
+brew install --ignore-dependencies maven
+----
+
 === Install plantuml
 
 ----
