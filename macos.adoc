@@ -161,7 +161,7 @@ brew install axel
 === Install httping
 
 ----
-brew install httping
+brew install httping (http check)
 ----
 
 === Install iperf3 (speed test)
