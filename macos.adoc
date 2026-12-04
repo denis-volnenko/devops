@@ -103,6 +103,12 @@ brew install glib
 brew install mc
 ----
 
+=== Install 7zip 
+
+----
+brew install sevenzip
+----
+
 === Install htop (process viewer)
 
 ----
