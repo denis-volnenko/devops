@@ -22,6 +22,16 @@ echo 'eval "$(/usr/local/bin/brew shellenv)"' >> ~/.zprofile
 eval "$(/usr/local/bin/brew shellenv)"
 ----
 
+=== Prepare brew folders
+
+----
+sudo mkdir -p /usr/local/var/homebrew
+sudo chown -R "$(whoami)":admin /usr/local/var/homebrew
+sudo chmod u+w /usr/local/var/homebrew
+
+
+----
+
 == Install libraries
 
 === Install pcre2 (for mc)
