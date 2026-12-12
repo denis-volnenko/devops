@@ -184,6 +184,12 @@ brew install nmap
 brew install codex
 ----
 
+=== Install claude
+
+----
+brew install --cask claude-code
+----
+
 === Install ollama (local model)
 
 ----
