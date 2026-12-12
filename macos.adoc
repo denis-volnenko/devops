@@ -210,6 +210,12 @@ brew install openjdk@8
 brew install --ignore-dependencies maven
 ----
 
+=== Install graphviz
+
+----
+brew install graphviz
+----
+
 === Install plantuml
 
 ----
